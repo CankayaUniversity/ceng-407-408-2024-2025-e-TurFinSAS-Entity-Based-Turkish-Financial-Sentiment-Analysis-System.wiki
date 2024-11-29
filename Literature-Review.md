@@ -432,13 +432,15 @@ the named entity labels for each token in the text.
 It is possible to obtain the Twitter (X) and BIST100 data that we will use in this project by
 various methods. Some of these methods are:
 
-### 5.1.1 Borsa Istanbul Data API: In the database and API services offered by Borsa
+### 5.1.1 Borsa Istanbul Data API: 
+In the database and API services offered by Borsa
 Istanbul, APIs allow you to obtain the prices, volumes, and index values that
 companies trade at daily or at certain intervals. Obtaining data through official APIs
 or data services can be one of the most definitive ways to ensure the reliability of the
 data.
 
-### 5.1.2 Twitter (X) API: It is possible to collect tweets using specific keywords,
+### 5.1.2 Twitter (X) API: 
+It is possible to collect tweets using specific keywords,
 hashtags or accounts via Twitter API provided by Twitter (X). Access to past tweets
 can be accessed with Academic Research Track and a wider data set can be obtained.
 In addition, Twitter’s paid Premium Search API can be used to pull even older tweets
@@ -450,7 +452,8 @@ continuously pulled with Filtered Stream Endpoint. In addition, access to the AP
 be provided using Python libraries such as Tweepy or . These libraries make it easier
 to pull tweets and structure the data.
 
-### 5.1.3 Web Scraping: Web scraping is defined as the process of extracting data from
+### 5.1.3 Web Scraping: 
+Web scraping is defined as the process of extracting data from
 pages on the internet. These processes are generally used for data analysis and
 research. Since it is possible to access current or historical data about BIST100
 companies on many financial sites, web scraping is one of the alternatives in the data
@@ -462,10 +465,10 @@ current news and economic situation analyses can be used in analyses about BIST1
 companies.
 
 The web scraping process generally consists of the following:
+
 **● Creating a Site Map:** First, it is determined which pages of the target site will
 be used to extract information and the HTML structure is analysed. It is
-defined which HTML elements contain data (for example, <div>, <span>, or
-<table>).
+defined which HTML elements contain data (for example, div, span, or, table).
 
 **● Determining HTML Tags and XPath:** The HTML elements containing the
 target data are determined. For example, it can extract certain HTML tags
@@ -517,7 +520,7 @@ these emojis to text is of great importance in terms of Sentiment Analysis.
 Emojis can be converted into meaningful words using the Python Demoji
 library.
 
-###5.2.2 Data Preprocessing
+### 5.2.2 Data Preprocessing
 
 **5.2.2.1 Removing Stop Words:**
 Stop words (e.g. "and", "but", "one") are words that do not contribute to
@@ -623,7 +626,7 @@ Using the data collection, processing, and conclusion methods we have gained fro
 we hope to bring new solutions to previously encountered problems and create an innovative project
 for the Turkish stock market in our own work.
 
-## References:
+# 8. References
 
 [1] Omar Y. Adwan () , Marwan Al-Tawil, Ammar M. Huneiti, Rawan A. Shahin, Abeer A. Abu
 Zayed, Razan H. Al-Dibsi, “Twitter Sentiment Analysis Approaches: A Survey”, pp. 79-93, 2020,
