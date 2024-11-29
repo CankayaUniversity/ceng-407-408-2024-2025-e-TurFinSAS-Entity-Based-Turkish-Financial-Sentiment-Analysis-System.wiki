@@ -1,1 +1,1 @@
-# TurFinSAS Entity Based Turkish Financial Sentiment Analysis System
+# e-TurFinSAS: Entity Based Turkish Financial Sentiment Analysis System
