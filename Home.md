@@ -1,0 +1,1 @@
+TurFinSAS Entity Based Turkish Financial Sentiment Analysis System
