@@ -363,6 +363,396 @@ Turkish has fewer pre-existing resources for Named Entity Recognition like
 pre-trained models and articles. The lack of resources makes harder to train a NER
 model for Turkish language.
 
+## 4.3. NER Methods[16]
+### a. Rule-Based Methods
+This approach is about identifying and creating a set of rules for the grammar of that
+language. These rules are used to classify entities in the text considering the grammar
+rules. Rule base methods are great in specific domains where entities are identified
+clearly, but they can be time consuming and hard to work with large data.
+
+### b. Statistical and Machine Learning Methods[17]
+Statistical Methods predicts named entities based on training data. Like Hidden
+Markov Models (HMM) and Conditional Random Fields (CRF). HMM predicts
+sequence of tags based on observed data. CRF captures dependencies between words
+in text. They are great as long as training data is good. In Machine learning various
+algorithms like decision trees or support vector machines (SVM) can be used.
+
+### c. Deep Learning Based Methods
+Recurrent Neural Networks (RNN) and transformer models have ability to model
+long-term dependencies in the text. To handle with rare words, they capture sequential
+data. Their best use case is large scale tasks with abundant training data.
+
+### d. Hybrid Methods
+Combines rules-based and machine learning methods to use the benefits of both.
+Despite the complexity, this method offers flexibility for various sources. Rule-based
+can quickly identify entities that are easy to recognize and ML to identify entities that
+are more complex.
+
+## 4.4 NER Process Steps[18]
+### a. Data Collection
+The first step is making a clear dataset. Dataset contains examples of text with named
+entities.
+
+### b. Data Preprocessing
+After the data is collected, data should be cleared from unnecessary words and
+characters. Then split the text into tokens to work with each part individually.
+Lemmatization means reducing the word to their root forms and it can be done if it is
+necessary.
+
+### c. Feature Extraction
+This step includes word embeddings, contextual features, and lexical features. In
+word embeddings, words are represented as vectors embeddings to capture semantic
+meaning. Contextual Features means considering near words for each token, and that
+gives cues for identifying entities. Feature choices can depend on the NER model that
+match with the system needs.
+
+### d. Model Training
+The next step is training a NER model with labeled dataset using ML or deep
+learning. The Model will learn to recognize patterns and relationships between words
+in text with their related named entity labels.
+
+### e. Model Evaluation
+Model evaluated with performance metrics like recall, precision, or F1-score. These
+metrics Then with the evaluation data, errors or low performance can be revealed and
+further improvements can be made.
+
+### f. Model Improvements
+In this step, based on the evaluation data, improvements are made for performance
+and errors if there is. Training data or model can be modified and adjusted
+accordingly for the requirements. Entity linking or normalization can be made if
+output of the NER model needs to be refined for better results.
+
+### g. Result
+In the last step, model can be tested on a new text. The model will apply
+preprocessing steps and extract needed data from the text, then the model will predict
+the named entity labels for each token in the text.
+
+# 5. Data Collection and Preprocessing
+## 5.1 Data Sources and Data Collection
+It is possible to obtain the Twitter (X) and BIST100 data that we will use in this project by
+various methods. Some of these methods are:
+
+### 5.1.1 Borsa Istanbul Data API: In the database and API services offered by Borsa
+Istanbul, APIs allow you to obtain the prices, volumes, and index values that
+companies trade at daily or at certain intervals. Obtaining data through official APIs
+or data services can be one of the most definitive ways to ensure the reliability of the
+data.
+
+### 5.1.2 Twitter (X) API: It is possible to collect tweets using specific keywords,
+hashtags or accounts via Twitter API provided by Twitter (X). Access to past tweets
+can be accessed with Academic Research Track and a wider data set can be obtained.
+In addition, Twitter’s paid Premium Search API can be used to pull even older tweets
+or more data. Premium Search API allows you to perform more in-depth historical
+searches and can provide data over a wider date range. Main API Functions: BIST100
+company names, symbols or specific hashtags can be searched with Search Tweets
+endpoint. (e.g. “$BIST” or “#BIST100”). Tweets containing specific keywords can be
+continuously pulled with Filtered Stream Endpoint. In addition, access to the API can
+be provided using Python libraries such as Tweepy or . These libraries make it easier
+to pull tweets and structure the data.
+
+### 5.1.3 Web Scraping: Web scraping is defined as the process of extracting data from
+pages on the internet. These processes are generally used for data analysis and
+research. Since it is possible to access current or historical data about BIST100
+companies on many financial sites, web scraping is one of the alternatives in the data
+collection process. In order to collect data such as current stock prices, transaction
+volumes, and price changes of BIST100 companies through web scraping, web pages
+that provide such data should be determined. Data obtained from financial sites such
+as TradingView, Investing.com, Yahoo Finance or financial news sites that include
+current news and economic situation analyses can be used in analyses about BIST100
+companies.
+
+The web scraping process generally consists of the following:
+**● Creating a Site Map:** First, it is determined which pages of the target site will
+be used to extract information and the HTML structure is analysed. It is
+defined which HTML elements contain data (for example, <div>, <span>, or
+<table>).
+
+**● Determining HTML Tags and XPath:** The HTML elements containing the
+target data are determined. For example, it can extract certain HTML tags
+with the methods included in the BeautifulSoup library. Specific elements can
+be accessed with XPath expressions using Scrapy or Selenium.
+
+**● Retrieving and Processing Data:** A request is sent to the web page and the
+necessary information is extracted.
+
+**● Cleaning and Saving Data:** The retrieved data is usually in raw form. For
+example, price data can be in string (text) type. Converting the data to
+numerical form when necessary and saving it to a CSV file or database is
+done at this stage.
+
+## 5.2 Data Cleaning and Preprocessing
+In our project, data preprocessing is a critical step in order to provide meaningful analysis of
+the data collected from Twitter. Raw data usually contains noise, which reduces the accuracy
+of the analysis. The proposed data cleaning and preprocessing techniques provide standards
+for text mining and sentiment analysis.
+
+### 5.2.1 Data Cleaning
+
+**5.2.1.1 Extracting Usernames, URLs, and Numbers:** Raw tweet data often
+contains usernames (@username), URLs, and meaningless numbers.
+Extracting usernames and URLs reduces text length and noise, resulting in
+more accurate sentiment analysis results. This problem can be solved by
+identifying and removing usernames and URLs using Python Regex or string
+manipulation methods.
+
+**5.2.1.2 Removal of Special Characters and Punctuation Marks:**
+Special characters (^, &, \, etc.) and punctuation marks that are frequently
+encountered in the texts we will obtain from Twitter need to be cleaned since
+they generally do not carry any meaning in data mining. Removing
+punctuation marks reduces the data size resulting from unnecessary words.
+The "string.punctuation" and "re.sub" methods [20] can be used to remove
+special characters and punctuation marks.
+
+**5.2.1.3. Uppercase-Lowercase Conversions:** The machine learning algorithms we will use may perceive uppercase and
+lowercase letters as different words. To prevent this data conflict, it is
+necessary to convert all text to lowercase and make the data uniform. This
+conversion can be easily done in Python using the "str.lower()" function.
+
+**5.2.1.4. Converting Emoji and Special Characters to Text:**
+Emojis, which are frequently used on Twitter as well as on every platform in
+social media, have meaning in terms of sentiment analysis. Because some
+users can express their feelings and opinions not only through text but also
+through tools such as emojis and special text. Converting the meanings of
+these emojis to text is of great importance in terms of Sentiment Analysis.
+Emojis can be converted into meaningful words using the Python Demoji
+library.
+
+###5.2.2 Data Preprocessing
+
+**5.2.2.1 Removing Stop Words:**
+Stop words (e.g. "and", "but", "one") are words that do not contribute to
+sentiment analysis. If these words are removed while preserving the meaning
+of the text, the data we collect will be free from unnecessary data load. In
+Python, NLTK or spaCy libraries can be used to identify and remove these
+words.
+
+**5.2.2.2 Tokenization:**
+Tokenization is defined as the process of separating sentences into
+meaningful words. Tokenization is very important in ensuring that data is
+divided into meaningful units for sentiment analysis. Tokenization can be
+performed using NLTK's "word_tokenize()" function or spaCy in this
+process.
+
+**5.2.2.3 Stemming and Lemmatization:**
+Stemming and stemming techniques are used to reduce words to their most
+basic roots. For example, the words "working" and "worked" are converted to
+the same root ("work"). This makes the data we will use more consistent
+when processing the data and prevents the model from shifting in meaning.
+NLTK's "SnowballStemmer" or spaCy's "Lemmatizer" functions can be used
+for stemming and stemming.
+In addition, since the data we will capture will be used in numerical analysis,
+scaling and normalization are also very important. According to the article
+Data Preprocessing for Stock Price Prediction Using LSTM and Sentiment
+Analysis [19], scaling the data within a certain range increases the
+performance of LSTM models, which are especially strong in time series and
+text analysis and effective in areas such as stock predictions and sentiment
+analysis. Tools such as "MinMaxScaler" can help in this process.
+
+As a result, Data Cleaning and Data Preprocessing techniques play a critical role to model the
+raw data and obtain more consistent results in the project. These techniques that can be used
+for this project (especially in financial data and social media text analysis) should be adapted
+with project specific methods to obtain higher quality and meaningful data.
+
+# 6. Previous Works
+There have been previous studies attempting to predict the trends of BIST30[21] or BIST100 indices
+by examining the stocks of multiple large companies that significantly influence these indices, as well
+as analyzing news about them through sentiment analysis. In some stocks, an accuracy rate of 86.56%
+was achieved using FastText and LSTM [22], and here are more examples with different algorithms
+with pictures[23].
+
+![image](https://github.com/user-attachments/assets/0fb31721-f66e-4619-9b87-f874df54c7fc)
+
+
+A comprehensive study has been conducted on sentiment analysis (SA) of financial texts. Sentiment
+analysis seeks to determine individuals' emotions and attitudes toward specific topics or products
+using text data. This research extracted sentiment polarity—negative, positive, and neutral—from
+financial texts through machine learning and deep learning algorithms. The machine learning
+approach applied Multinomial Naïve Bayes (MNB) and Logistic Regression (LR) classifiers, while
+deep learning techniques included Recurrent Neural Network (RNN), Long Short-Term Memory
+(LSTM), and Gated Recurrent Unit (GRU) models. MNB and LR achieved good and very good
+accuracy rates, respectively, while RNN, LSTM, and GRU demonstrated excellent accuracy rates. The
+findings suggest that preprocessing steps positively impacted accuracy [24].
+In another study For sentiment analysis, FastText was used, a library known for its efficient word
+vector representations, particularly for morphologically rich languages like Turkish. The FastText
+model classified Turkish news articles as positive, negative, or neutral based on manually labeled
+training data of 500 samples [25]. The LSTM-RNN was chosen to capture sequential dependencies in
+time-series data, making it suitable for stock trend predictions.Experiments on 8 years of data revealed
+that the model's F1 score, which was around 0.56 without sentiment analysis, increased to 0.65 when
+sentiment labels were included. The results suggest that the model with sentiment labels better fits
+actual prices, particularly during periods of high stock price volatility.
+
+![image](https://github.com/user-attachments/assets/7fb94e31-fa24-4529-b42c-c3cf6817d318)
+
+Our goal is to improve these accuracy rates by using similar or different models and leveraging the
+increased amount of data available due to the rise in social media usage. In undertaking sentiment
+analysis of financial textual data, several challenges are anticipated based on similar studies and prior
+research in the field. Addressing these issues is essential to enhance model accuracy and efficiency.
+
+First problem we will face is probably Data Quality and Complexity: Financial text data, especially
+from social media, often includes posts that are either overly lengthy, contain complex or nuanced
+emotional content, or use non-standard characters and symbols [26]. Such variability in data quality
+can complicate preprocessing and impact model performance. To mitigate this, rigorous preprocessing
+steps will be implemented, including data cleaning, tokenization, and feature selection. These steps
+aim to standardize and simplify the input text data, allowing models to better capture sentiment.
+
+Real-Time Analysis may be the second one, running algorithms on big data such as tweets could be
+hard to produce some results fast. We can call it as Limited Optimization Techniques: Optimization
+19
+techniques, such as swarm or bat optimization, can enhance model accuracy and reduce computation
+time, but these approaches remain underexplored in financial sentiment analysis [27]. To maximize
+model performance, our study will implement advanced optimization algorithms during the training
+phase. These techniques aim to refine the model parameters dynamically, potentially improving
+sentiment classification without sacrificing speed.
+
+High Volatility in Stock Prices: Stock prices are inherently volatile, and sentiment analysis can
+sometimes be insufficient to capture rapid market shifts. Studies have shown that sentiment analysis
+models tend to perform better during stable periods but struggle when there is high volatility [28].
+This limitation suggests that while sentiment data adds value, further enhancements in feature
+engineering and model selection are necessary to account for extreme market changes.
+
+# 7. Conclusion
+This project aims to examine investor behavior and market sentiment by analyzing tweets published
+on social media about the companies with the highest market capitalization on the Borsa İstanbul
+(BIST100). A sentiment analysis model based on assets, developed in the field of Turkish Financial
+Natural Language Processing (NLP), will classify the sentiment of tweets as positive, negative, or
+neutral. The model will provide a decision support mechanism for investors and market analysts,
+enabling them to predict market trends more accurately, while also allowing companies to assess
+public perception and brand strategies.
+
+Using the data collection, processing, and conclusion methods we have gained from previous studies,
+we hope to bring new solutions to previously encountered problems and create an innovative project
+for the Turkish stock market in our own work.
+
+## References:
+
+[1] Omar Y. Adwan () , Marwan Al-Tawil, Ammar M. Huneiti, Rawan A. Shahin, Abeer A. Abu
+Zayed, Razan H. Al-Dibsi, “Twitter Sentiment Analysis Approaches: A Survey”, pp. 79-93, 2020,
+https://www.learntechlib.org/p/217980/
+
+[2] Mayur Wankhade1,2 · Annavarapu Chandra Sekhara Rao1,2 · Chaitanya Kulkarni1,2, “A survey
+on sentiment analysis methods, applications, and challenges”, pp. 5731-5780, 2022,
+https://link.springer.com/article/10.1007/S10462-022-10144-1
+
+[3] Marouane Birjali ∗ , Mohammed Kasri, Abderrahim Beni-Hssane, “A comprehensive survey on
+sentiment analysis: Approaches, challenges and trends ”, pp. 1-26, 2021,
+https://www.sciencedirect.com/science/article/pii/S095070512100397X
+
+[4] Parastoo Golpour 1 , Majid Ghayour-Mobarhan 2,3, Azadeh Saki 1,* , Habibollah Esmaily 4 , Ali
+Taghipour 4,5, Mohammad Tajfard 4,6, Hamideh Ghazizadeh 2,7, Mohsen Moohebati 3 and Gordon
+A. Ferns, “Comparison of Support Vector Machine, Naïve Bayes and Logistic Regression for
+Assessing the Necessity for Coronary Angiography ”, pp. 1-9, 2020
+https://www.mdpi.com/1660-4601/17/18/6449
+
+[5] Alexander Ligthart1 · Cagatay Catal2 · Bedir Tekinerdogan1, “Systematic reviews in sentiment
+analysis: a tertiary study”, pp. 4997-5053, 2021,
+https://link.springer.com/article/10.1007/s10462-021-09973-3
+
+[6] Travis Adams, Andrea Ajello, Diego Silva, Francisco Vazquez-Grande, “More than Words:
+Twitter Chatter and Financial Market Sentiment ”, pp. 1-35, 2023,
+https://www.federalreserve.gov/econres/feds/files/2023034pap.pdf
+
+[7] Gabriele Ranco1 , Darko Aleksovski2 *, Guido Caldarelli1,3,4, Miha Grčar2 , Igor Mozetič2,
+“The Effects of Twitter Sentiment on Stock Price Returns”, pp. 1-21, 2015,
+https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0138441
+
+[8] Avar, B., & Ceylan, H., “Morphological Analysis and Applications in Turkish Natural Language
+Processing”,2017
+
+[9] Sak, H., Güngör, T., & Saraçlar, M., “Turkish Language Resources: A Collection of Tools and
+Resources for Turkish Natural Language Processing”,2008
+
+[10] Öztürk, N., & Ayvaz, S., “Sentiment Analysis on Twitter: A Text Mining Approach to the Syrian
+Refugee Crisis in Turkey”, 4(3),pp. 251-272,2008
+
+[11] Avvad, H., & Ereren, E.,”Sentiment Analysis in Turkish Tweets Using Dif erent Machine
+Learning Algorithms”,pp. 108-120,2024, Artificial Intelligence Theory and Applications » Makale »
+Sentiment Analysis in Turkish Tweets Using Different Machine Learning Algorithms
+
+[12] Eren, İ., & Yıldırım, Ö., “Domain-specific Word Embeddings for Turkish Financial Texts”, In
+Proceedings of the 27th Signal Processing and Communications Applications Conference,2019
+
+[13] Şahin, M., & Gülşen, Ö., “Analysis of Financial News with Word Embeddings for Turkish
+Language”, Journal of Language Technology and Computational Linguistics.2021
+
+[14]Zeynep Banu Özger, Banu Diri, “Türkçe Dokümanlar İçin Kural Tabanlı Varlık İsmi Tanıma”.
+https://dergipark.org.tr/en/pub/tbbmd/issue/22245/238798
+
+[15]Kübra Adalı, A. Cüneyd Tantuğ, “Annotation of Financial Entities Using A Comprehensive
+Scheme in Turkish”.
+https://ieeexplore.ieee.org/abstract/document/9864782
+
+[16]Zulkarnain, Tsarina Dwi Putri, “Intelligent transportation systems (ITS): A systematic review
+using a Natural Language Processing (NLP) approach”.
+https://www.cell.com/action/showPdf?pii=S2405-8440%2821%2902718-3
+
+[17] Pierre Lison, Aliaksandr Hubin, Jeremy Barnes, Samia Touileb, “Named Entity Recognition
+without Labelled Data: A Weak Supervision Approach”.
+https://arxiv.org/pdf/2004.14723
+
+[18]Abid All Awan, “What is Named Entity Recognition (NER)? Methods, Use Cases, and
+Challenges”.
+https://www.datacamp.com/blog/what-is-named-entity-recognition-ner?utm_source=google&utm_me
+dium=paid_search&utm_campaignid=19589720821&utm_adgroupid=152984011814&utm_device=c
+&utm_keyword=&utm_matchtype=&utm_network=g&utm_adpostion=&utm_creative=71991424596
+1&utm_targetid=dsa-2222697810918&utm_loc_interest_ms=&utm_loc_physical_ms=9210493&utm
+_content=DSA~blog~Machine-Learning&utm_campaign=230119_1-sea~dsa~tofu_2-b2c_3-row-p1_
+4-prc_5-na_6-na_7-le_8-pdsh-go_9-nb-e_10-na_11-na-
+
+[19] Pardeep Kumar, Kanwal Garg, “Data Cleaning of Raw Tweets for Sentiment Analysis”, “IEEE
+Xplore”: https://ieeexplore.ieee.org/document/9181326
+
+[20] Aditya Singh Rajpurohit, Harshada Mhaske, Pradnya Sangitbabu Gaikwad, “Data Preprocessing
+for Stock Price Prediction Using LSTM and Sentiment Analysis”, “IEEE Xplore”:
+https://ieeexplore.ieee.org/document/10112026
+
+[21],[25] Muhlis Sarıyer, Ahmet Akıl, Feyza Nur Bulgurcu, Fatih Emin Öge, Murat Can Ganiz,
+“Individual Stock Price Prediction by Using KAP and Twitter Sentiments with Machine Learning for
+BIST30”.
+https://ieeexplore.ieee.org/abstract/document/9894172
+
+[22],[23] Zeynep Hilal Kilimci; Ramazan Duvar, “An Efficient Word Embedding and Deep Learning
+Based Model to Forecast the Direction of Stock Exchange Market Using Twitter and Financial News
+Sites: A Case of Istanbul Stock Exchange (BIST 100)”.
+https://ieeexplore.ieee.org/abstract/document/9218927
+
+[24],[26],[27] Ahmad, H. O., & Umar, S. U. (2023).” Sentiment analysis of financial textual data
+using machine learning and deep learning models”, pp, 156-157, 2023
+https://www.informatica.si/index.php/informatica/article/view/4673
+
+[28]Adnan GUMUS , C. Okan SAKAR, “Stock Market Prediction in Istanbul Stock Exchange
+by Combining Stock Price Information and Sentiment Analysis”, p, 25, 2021
+https://dergipark.org.tr/en/pub/jeps/issue/59877/683952
+
+● OpenAI Chat Gpt: https://chatgpt.com/
+
+● Tweepy: https://docs.tweepy.org/en/stable/
+
+● Beautiful Soup: https://www.crummy.com/software/BeautifulSoup/bs4/doc/
+
+● Scrapy: https://docs.scrapy.org/en/latest/
+
+● Selenium: https://www.selenium.dev/documentation/
+
+● Demoji: https://pypi.org/project/demoji/
+
+● NLTK: https://www.nltk.org/
+
+● spaCy: https://spacy.io/
+
+● IBM: https://www.ibm.com/topics/named-entity-recognition
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
