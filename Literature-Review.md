@@ -468,7 +468,7 @@ The web scraping process generally consists of the following:
 
 **● Creating a Site Map:** First, it is determined which pages of the target site will
 be used to extract information and the HTML structure is analysed. It is
-defined which HTML elements contain data (for example, <div>, <span>, or, <table>).
+defined which HTML elements contain data (for example, div, span, or, table).
 
 **● Determining HTML Tags and XPath:** The HTML elements containing the
 target data are determined. For example, it can extract certain HTML tags
