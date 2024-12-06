@@ -167,13 +167,9 @@ sentiment analysis results.
 ## 3.2. Functional Requirements
 ### 3.2.1. Login/Register Use Case
 Use Case:
-
 ● Login 
-
 ● Register
- 
 ● Login as Admin
- 
 ● Exit 
 
 Diagram:
