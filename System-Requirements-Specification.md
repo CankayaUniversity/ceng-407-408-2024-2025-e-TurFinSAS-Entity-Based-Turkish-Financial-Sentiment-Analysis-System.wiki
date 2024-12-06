@@ -201,14 +201,21 @@ Exiting the System:
 the "Exit" function. 
 ### 3.2.2. Admin Use Case 
 Use Case:
+
 ● Update data
+
 ● Change data frequency 
+
 ● Change data 
+
 ● Change NLP method 
+
 
 Diagram:
 
 ![Admin](https://github.com/user-attachments/assets/d21356b0-a877-4a9e-ae74-16e13a349195)
+
+
 Brief Description:
 The use case diagram illustrates the functionalities available to an Admin in the system, 
 focusing on data management and system configuration. The admin role is pivotal, as it 
@@ -239,10 +246,15 @@ sentiment analysis.
 Turkish financial texts 
 ### 3.2.3. Main Page Use Case 
 Use Case:
+
 ● View BIST100 Analysis
+
 ● Compare analysis of 2 BIST100 companies 
+
 ● Add BIST100 companies to favourites
+
 ● Display details of stock market shares 
+
 
 Diagram:
 
@@ -268,13 +280,21 @@ Display of a BIST100 stock share:
 etc. about the share. 
 ### 3.2.4. Notification Use Case 
 Use Case:
+
 ● Set Notification Preferences
-● Receive Notification Preferences 
-● Sent Notification 
-● Read Notification 
+
+● Receive Notification Preferences
+ 
+● Sent Notification
+ 
+● Read Notification
+ 
 
 Diagram:
+
 ![Notification](https://github.com/user-attachments/assets/55c0fb80-58f2-47cf-af7a-863669629e35)
+
+
 Brief Description:
 The Notification System use case diagram illustrates the main methods of sending notifications 
 to the user, through the user’s notification preferences. 
