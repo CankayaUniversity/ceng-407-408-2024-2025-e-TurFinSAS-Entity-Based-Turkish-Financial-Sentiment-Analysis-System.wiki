@@ -125,11 +125,14 @@ launch, maintenance and updates are carried out regularly.
 ## 2.2. User Characteristic
 ### 2.2.1. Participants 
 ● Participants must have a professional or academic interest in financial 
-markets or Natural Language Processing (NLP). 
+markets or Natural Language Processing (NLP).
+ 
 ● Participants must be proficient in Turkish language, as the analysed data and 
 simulation outputs will be in Turkish. 
+
 ● Participants must have a basic understanding of sentiment analysis concepts 
 and methodologies. 
+
 ● Participants must be familiar with the Borsa Istanbul (BIST100) or financial 
 data interpretation. 
 
