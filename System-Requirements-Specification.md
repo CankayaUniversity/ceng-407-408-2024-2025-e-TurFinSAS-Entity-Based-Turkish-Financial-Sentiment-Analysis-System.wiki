@@ -101,6 +101,7 @@ changing requirements through small, manageable work cycles (e.g., sprints). Alt
 initially developed for software development, today it is widely used in different sectors such 
 as marketing, finance and manufacturing. Adopting a continuous improvement and value￾oriented approach, Agile enables teams to work more efficiently and effectively. 
 
+
 ● In the Analysis & Planning phase, it is decided which data will be collected, from 
 where, and under which topics. Along with task distribution for the team, deficiencies and 
 requirements are identified, and a timeline is created. 
@@ -168,7 +169,7 @@ Use Case:
 ● Login as Admin 
 ● Exit 
 Diagram:
-Figure 2. Login/Register Use Case Diagram
+![Login](https://github.com/user-attachments/assets/7bf8cbf6-70d5-497c-b469-7a06be8faace)
 
 Brief Description:
 The Login/Register use case diagram illustrates the core functionalities for system entry and 
@@ -196,7 +197,7 @@ Use Case:
 ● Change NLP method 
 
 Diagram:
-Figure 3. Admin Use Case Diagram
+![Admin](https://github.com/user-attachments/assets/d21356b0-a877-4a9e-ae74-16e13a349195)
 Brief Description:
 The use case diagram illustrates the functionalities available to an Admin in the system, 
 focusing on data management and system configuration. The admin role is pivotal, as it 
@@ -233,7 +234,7 @@ Use Case:
 ● Display details of stock market shares 
 
 Diagram:
-Figure 4. Main Page Use Case Diagram
+
 Brief Description:
 The Main Page use case diagram illustrates the core functionalities for system options of 
 BIST100 companies.
@@ -262,7 +263,7 @@ Use Case:
 ● Read Notification 
 
 Diagram:
-Figure 5. Notification Use Case Diagram
+![Notification](https://github.com/user-attachments/assets/55c0fb80-58f2-47cf-af7a-863669629e35)
 Brief Description:
 The Notification System use case diagram illustrates the main methods of sending notifications 
 to the user, through the user’s notification preferences. 
