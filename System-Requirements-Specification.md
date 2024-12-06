@@ -168,9 +168,13 @@ sentiment analysis results.
 ### 3.2.1. Login/Register Use Case
 Use Case:
 ● Login 
-● Register 
-● Login as Admin 
+
+● Register
+ 
+● Login as Admin
+ 
 ● Exit 
+
 Diagram:
 ![Login](https://github.com/user-attachments/assets/7bf8cbf6-70d5-497c-b469-7a06be8faace)
 
