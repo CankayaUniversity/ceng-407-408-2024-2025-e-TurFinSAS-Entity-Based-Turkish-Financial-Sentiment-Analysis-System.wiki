@@ -5,10 +5,15 @@ posts (tweets) about the top 100 companies listed on the Borsa Istanbul (BIST100
 the highest market value and trading volume. By analysing these posts, the project aims to 
 classify sentiments as positive, negative, or neutral, with the following objectives: 
 ● Supporting investors in their decision-making processes.
+
 ● Better predicting market trends.
+
 ● Enabling companies to evaluate their social media image.
+
 ● Developing early warning mechanisms for financial crises or unexpected events.
+
 ● Providing a new data source for testing behavioural finance theories.
+
 ## 1.2. Scope of Project 
 This project aims to deeply analyse the relationship between social media sentiment and 
 financial market dynamics in Turkey. It focuses on the 100 companies with the highest market 
@@ -182,23 +187,35 @@ Diagram:
 ![Login](https://github.com/user-attachments/assets/7bf8cbf6-70d5-497c-b469-7a06be8faace)
 
 Brief Description:
+
 The Login/Register use case diagram illustrates the core functionalities for system entry and 
 exit processes for two types of users: Participants and Admins. Both user roles can exit the 
 system, but their other actions differ: 
-● Participants can initiate the system without logging in. 
+
+● Participants can initiate the system without logging in.
+ 
 ● Admins are required to log in using their credentials, specifically a username and 
 password. 
+
 Step-by-Step Description:
-Participant Access: 
-● The Participant is allowed to start the system without the need for login credentials. 
+
+Participant Access:
+ 
+● The Participant is allowed to start the system without the need for login credentials.
+ 
 ● They can proceed directly to use functions that do not require authentication. 
-Admin Login Process: 
+
+Admin Login Process:
+ 
 ● The admin must log in using a valid Admin username and password. 
+
 ● If the provided password is invalid for the given username, the system will prompt the 
 admin to re-enter their credentials until successful login. 
+
 Exiting the System: 
 ● Both Participants and Admins have the option to exit the system at any point by selecting 
-the "Exit" function. 
+the "Exit" function.
+ 
 ### 3.2.2. Admin Use Case 
 Use Case:
 
@@ -217,34 +234,52 @@ Diagram:
 
 
 Brief Description:
+
 The use case diagram illustrates the functionalities available to an Admin in the system, 
 focusing on data management and system configuration. The admin role is pivotal, as it 
 oversees modifying data sources, updating processing methods, and adjusting system settings 
 for optimal performance. 
-Step-by-Step Description: 
+
+Step-by-Step Description:
+ 
 Admin Login Requirement: 
+
 ● Only Admins can access these functionalities. They must log in to ensure secure 
 operations. 
+
 ● The system verifies the admin’s credentials before granting access. 
 
-Update Data: 
-● Admins can trigger updates to the data repository. 
+Update Data:
+ 
+● Admins can trigger updates to the data repository.
+ 
 ● This functionality ensures the most recent data (e.g., tweets or financial texts) is available 
 for analysis. 
-Change Data Frequency: 
-● Admins can modify how often the system fetches and processes new data. 
+
+Change Data Frequency:
+ 
+● Admins can modify how often the system fetches and processes new data.
+ 
 ● This could involve scheduling updates daily, weekly, or in real time, depending on user 
-requirements. 
-Change Data: 
+requirements.
+ 
+Change Data:
+
 ● This allows Admins to replace or alter data sources. 
+
 ● For instance, changing the data provider or transitioning from historical data to live data 
 streams. 
+
 Change NLP Method: 
+
 ● Admins can switch or upgrade the Natural Language Processing (NLP) technique used in 
-sentiment analysis. 
+sentiment analysis.
+ 
 ● For example, transitioning from a pre-trained model to a custom-built model tailored for 
-Turkish financial texts 
+Turkish financial texts
+ 
 ### 3.2.3. Main Page Use Case 
+
 Use Case:
 
 ● View BIST100 Analysis
@@ -259,25 +294,38 @@ Use Case:
 Diagram:
 
 Brief Description:
+
 The Main Page use case diagram illustrates the core functionalities for system options of 
 BIST100 companies.
+
 Step-by-Step Description:
-View Companies Analysis: 
+
+View Companies Analysis:
+ 
 ● The feature that welcomes users. 
+
 ● Thanks to that feature users can view all analyses of BIST100 companies and their share 
 price prediction without any effort after the sign in. 
+
 ● Share price prediction is displayed according to the user’s term choice, short - medium 
 - long. 
 
-Comparing 2 stock market shares: 
-● Users can compare shares’ prices and analysis via that feature 
+Comparing 2 stock market shares:
+ 
+● Users can compare shares’ prices and analysis via that feature
+ 
 ● Also help users understand the difference between shares through graphics etc. 
-Add any of the BIST100 company to favourites: 
+
+Add any of the BIST100 company to favourites:
+ 
 ● Users can add BIST100 companies they are interested in to their favourites and access 
-them quickly. 
+them quickly.
+ 
 Display of a BIST100 stock share: 
+
 ● Users redirect to the details page that include news, short - medium - long term analysis 
-etc. about the share. 
+etc. about the share.
+ 
 ### 3.2.4. Notification Use Case 
 Use Case:
 
@@ -296,32 +344,52 @@ Diagram:
 
 
 Brief Description:
+
 The Notification System use case diagram illustrates the main methods of sending notifications 
 to the user, through the user’s notification preferences. 
+
 Step-by-Step Description:
-Set Notification Preferences: 
-● The feature that users can select notification preference. 
-● Users can select notification content and shipping type. 
+
+Set Notification Preferences:
+ 
+● The feature that users can select notification preference.
+ 
+● Users can select notification content and shipping type.
+ 
 ● Users can change preferences and turn off notifications any time. 
 
 Receive Notification Preferences: 
-● System can access each user's notification preference data. 
-● System receives each user’s selected notification content and shipping type. 
-Sent Notification: 
+
+● System can access each user's notification preference data.
+ 
+● System receives each user’s selected notification content and shipping type.
+ 
+Sent Notification:
+ 
 ● The system groups notifications according to their types and each user is sent 
-notifications from the types they have selected. 
+notifications from the types they have selected.
+ 
 ● The system sends user-selected notifications using the user-selected notification 
-shipping type. 
-Read Notification: 
-● Users can read the notifications via the sending method the user prefers. 
+shipping type.
+ 
+Read Notification:
+ 
+● Users can read the notifications via the sending method the user prefers.
+ 
 ### 3.2.5. Display Details of Stock Market Shares Use Case 
-Use Case: 
-● Market Statistics 
-● Performance History 
+
+Use Case:
+ 
+● Market Statistics
+ 
+● Performance History
+ 
 ● Real Time Stock Details 
+
 ● View News and Analysis about Stock 
 
 Diagram:
+
 Figure 6. Display Details of Stock Market Shares Use Case Diagram
 Brief Description: 
 The Display Details of Stock Market Shares use case diagram illustrates the ability of users to 
