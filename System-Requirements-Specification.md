@@ -167,9 +167,13 @@ sentiment analysis results.
 ## 3.2. Functional Requirements
 ### 3.2.1. Login/Register Use Case
 Use Case:
-● Login 
+
+● Login
+ 
 ● Register
+
 ● Login as Admin
+
 ● Exit 
 
 Diagram:
@@ -203,6 +207,7 @@ Use Case:
 ● Change NLP method 
 
 Diagram:
+
 ![Admin](https://github.com/user-attachments/assets/d21356b0-a877-4a9e-ae74-16e13a349195)
 Brief Description:
 The use case diagram illustrates the functionalities available to an Admin in the system, 
