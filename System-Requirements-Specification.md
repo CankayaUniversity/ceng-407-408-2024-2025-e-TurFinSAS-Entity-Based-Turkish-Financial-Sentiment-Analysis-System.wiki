@@ -92,6 +92,9 @@ potential risks, ensuring timely and informed actions.
 Tailored to the Turkish financial ecosystem, this product leverages big data analytics to 
 enhance market analysis and strategic planning. 
 ### 2.1.1. Software Methodology
+
+![WhatsApp Görsel 2024-11-29 saat 16 34 38_1a60b592](https://github.com/user-attachments/assets/06caf831-48c7-413d-a7d0-b734c60e6294)
+
 We decided to use the agile methodology while doing our project. Agile methodology is 
 a flexible and collaborative approach used in software development and project management. 
 In short, agility is a paradigm shift in the usual way of working. The word agile has passed into 
