@@ -310,8 +310,7 @@ View Companies Analysis:
 ● Thanks to that feature users can view all analyses of BIST100 companies and their share 
 price prediction without any effort after the sign in. 
 
-● Share price prediction is displayed according to the user’s term choice, short - medium 
-- long. 
+● Share price prediction is displayed according to the user’s term choice, short - medium - long. 
 
 Comparing 2 stock market shares:
  
