@@ -113,28 +113,23 @@ as marketing, finance and manufacturing. Adopting a continuous improvement and v
 ● In the Analysis & Planning phase, it is decided which data will be collected, from 
 where, and under which topics. Along with task distribution for the team, deficiencies and 
 requirements are identified, and a timeline is created. 
-
 ● In the Design phase, decisions are made regarding which technologies and methods will 
 be used for the project. Since a Turkish NLP model will be created at this stage, care is taken to 
 select methods that are effective for Turkish, and answers are sought to the question of how 
 these methods and the literature can be contributed to. 
-
 ● In the Build phase, the project is implemented by following the previous two phases as 
 closely as possible. This phase includes the NLP model, UI, backend, and all other remaining 
 project components. 
 
 ● In the Test & Deploy phase, all components of the final version of the project are tested, 
 and it is prepared for release. 
-
 ● In the Review phase, the final version of the project is shared with stakeholders and 
 optionally with potential users, and feedback is collected. Stakeholders make new decisions 
 regarding the project's shortcomings and additional requests, marking the end of the cycle for 
 the next iteration. After this step, the project can either be published or move into a new agile 
 cycle, with all steps repeated. 
-
 ● In the Launch phase, the final version of the completed project is published. After the 
 launch, maintenance and updates are carried out regularly. 
-
 ## 2.2. User Characteristic
 ### 2.2.1. Participants 
 ● Participants must have a professional or academic interest in financial 
@@ -300,6 +295,9 @@ Use Case:
 
 
 Diagram:
+
+![Ekran görüntüsü 2024-12-10 213739](https://github.com/user-attachments/assets/cfa3184c-2965-43af-a7ac-6e81a008f9aa)
+
 
 Brief Description:
 
