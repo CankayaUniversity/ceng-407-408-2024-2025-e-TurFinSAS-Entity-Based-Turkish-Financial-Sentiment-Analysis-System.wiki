@@ -310,7 +310,7 @@ View Companies Analysis:
 ● Thanks to that feature users can view all analyses of BIST100 companies and their share 
 price prediction without any effort after the sign in. 
 
-● Share price prediction is displayed according to the user’s term choice, short - medium - long. 
+● Share price prediction is displayed according to the user’s term choice, short-medium-long. 
 
 Comparing 2 stock market shares:
  
@@ -395,24 +395,37 @@ Diagram:
 ![Display Details of Stock Market Shares](https://github.com/user-attachments/assets/29133883-2248-4cad-aa0b-6289be259a96)
 
 Brief Description: 
+
 The Display Details of Stock Market Shares use case diagram illustrates the ability of users to 
 view variety of details about stock market shares for companies listed on BIST100 
 
 Step-by-Step Description:
+
 View Statistics: 
+
 ● The user select company or a sector from BIST100.
+
 ● The user can see market capitalization, trading volume and other metrics to evaluate the 
 current financial situation of the company or sector. 
 
 Performance History: 
+
 ● The system displays trends in certain time periods decided by the user. 
+
 ● Users can select a certain time period and access historical stock price data. 
+
 Real Time Stock Details:
+
 ● The system gives live updates about stock price and other metrics. 
+
 ● Users can view real time data in stock performance and use it to make decisions. 
+
 View News and Analysis about Stock:
+
 ● The user can see news and read analysis about the stock or sector they choose. 
+
 ● This feature allows users to keep up with new updates in stocks and sectors. 
+
 ## 3.3. Performance Requirement 
 Since the analysis model runs on one computer, and the results will reach the user by 
 application, it does not require good performance hardware. An Android or iOS device such as 
