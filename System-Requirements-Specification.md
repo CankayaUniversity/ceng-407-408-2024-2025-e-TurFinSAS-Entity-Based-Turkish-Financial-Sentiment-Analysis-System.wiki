@@ -393,10 +393,12 @@ Use Case:
 
 Diagram:
 
-Figure 6. Display Details of Stock Market Shares Use Case Diagram
+![Display Details of Stock Market Shares](https://github.com/user-attachments/assets/29133883-2248-4cad-aa0b-6289be259a96)
+
 Brief Description: 
 The Display Details of Stock Market Shares use case diagram illustrates the ability of users to 
 view variety of details about stock market shares for companies listed on BIST100 
+
 Step-by-Step Description:
 View Statistics: 
 ● The user select company or a sector from BIST100.
@@ -459,14 +461,21 @@ markets) by flagging abnormal patterns in social media data.
 
 # 4. REFERENCES
 • For drawing Use Case Diagrams (Figure 2-6): https://app.diagrams.net/
+
 • For drawing Agile Diagram (Figure 1.): https://wepik.com/
+
 • [1] Google Play App Requirements: https://support.google.com/googleplay/android￾developer/answer/11926878?hl=en
+
 • [2] Apple iOS App Store Requirements: https://developer.apple.com/news/upcoming￾requirements/
+
 • Use Case Explanation:
 https://www.techtarget.com/searchsoftwarequality/definition/use-case
+
 • Functional & Non-Functional Requirements Explanation:
 https://www.jamasoftware.com/requirements-management-guide/writing￾requirements/functional-requirements-examples-and-templates
+
 • Agile Methodology Explanation: https://asana.com/resources/agile-methodology
+
 • Software Requirement Specification Example Template:
 https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fwww.cse.msu.edu
 %2F~cse435%2FHandouts%2FSRSExample-webapp.doc&wdOrigin=BROWSELINK
