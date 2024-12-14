@@ -1,1 +1,0 @@
-Description of our project on web page.
