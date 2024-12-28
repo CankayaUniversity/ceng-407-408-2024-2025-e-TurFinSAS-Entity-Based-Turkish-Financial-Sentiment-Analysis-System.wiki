@@ -286,8 +286,7 @@ The Sound Design module is responsible for enhancing the user experience through
 
 •For drawing Prototype User Interfaces (Figure 9-12.): https://www.figma.com/ 
 
-•For more information about Agile Methodology: [https://www.geeksforgeeks.org/what]
-(https://www.geeksforgeeks.org/what-is-agile-methodology/)[-](https://www.geeksforgeeks.org/what-is-agile-methodology/)[is](https://www.geeksforgeeks.org/what-is-agile-methodology/)[-](https://www.geeksforgeeks.org/what-is-agile-methodology/)[agile](https://www.geeksforgeeks.org/what-is-agile-methodology/)[-](https://www.geeksforgeeks.org/what-is-agile-methodology/)[methodology/](https://www.geeksforgeeks.org/what-is-agile-methodology/) 
+•For more information about Agile Methodology:[https://www.geeksforgeeks.org/what](https://www.geeksforgeeks.org/what-is-agile-methodology/)[-](https://www.geeksforgeeks.org/what-is-agile-methodology/)[is](https://www.geeksforgeeks.org/what-is-agile-methodology/)[-](https://www.geeksforgeeks.org/what-is-agile-methodology/)[agile](https://www.geeksforgeeks.org/what-is-agile-methodology/)[-](https://www.geeksforgeeks.org/what-is-agile-methodology/)[methodology/](https://www.geeksforgeeks.org/what-is-agile-methodology/)
 
 •For more information about Software Development Phases: [https://www.harness.io/blog/software](https://www.harness.io/blog/software-development-life-cycle-phases)[-](https://www.harness.io/blog/software-development-life-cycle-phases)[development](https://www.harness.io/blog/software-development-life-cycle-phases)[-](https://www.harness.io/blog/software-development-life-cycle-phases)[life](https://www.harness.io/blog/software-development-life-cycle-phases)[-](https://www.harness.io/blog/software-development-life-cycle-phases)[cycle](https://www.harness.io/blog/software-development-life-cycle-phases)[-](https://www.harness.io/blog/software-development-life-cycle-phases)[phases](https://www.harness.io/blog/software-development-life-cycle-phases) 
 
