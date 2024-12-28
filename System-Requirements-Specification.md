@@ -4,6 +4,7 @@ The purpose of this project is to conduct entity-based sentiment analysis of soc
 posts (tweets) about the top 100 companies listed on the Borsa Istanbul (BIST100), which have 
 the highest market value and trading volume. By analysing these posts, the project aims to 
 classify sentiments as positive, negative, or neutral, with the following objectives: 
+
 ● Supporting investors in their decision-making processes.
 
 ● Better predicting market trends.
@@ -33,6 +34,7 @@ process will be developed to clean elements such as noise (slang, abbreviations,
 commonly seen in tweets and to standardize the texts. Within the scope of the project, the scope 
 of the model will be expanded to correctly understand the terms and jargons frequently used in 
 financial texts. 
+
 The performance of the sentiment analysis model will be evaluated using well-known 
 metrics such as accuracy, F1 score, precision, recall, and AUC-ROC curve. The findings from 
 this project will be usable in various fields. For example, it will provide a clearer picture of 
@@ -41,6 +43,7 @@ Companies will be able to evaluate their social media image and brand perception
 and develop improvement strategies. In addition, this project will create a new data source that 
 will contribute to behavioural finance studies to examine the impact of emotional reactions on 
 financial decisions. 
+
 However, the project also aims to contribute to the development of decision support 
 systems. In order to create early warning mechanisms, especially for financial crises or 
 unexpected events, the data obtained from sentiment analysis will be integrated with traditional 
@@ -50,34 +53,17 @@ for investors, analysts and companies by combining social media analytics with f
 market research.
 
 ## 1.3. Glossary
-Term Definition 
-BIST100 Collecting Turkish-language tweets about 
-BIST100 companies from the Twitter/X 
-platform.
-Sentiment Analysis Developing an entity-based sentiment analysis 
-model tailored to the morphological richness of 
-the Turkish language and financial texts. 
-Natural Language Processing 
-(NLP) 
-A subfield of artificial intelligence focused on 
-enabling computers to understand and process 
-human language. 
-Machine Learning (ML) A field of artificial intelligence that enables 
-computers to learn from data without explicit 
-programming.
-Entity-Based Sentiment Analysis A method of analysing sentiments specifically 
-associated with an entity (e.g., a company). 
-Twitter/X A social media platform where users share short 
-text-based posts for communication. 
-F1 Score A metric that balances precision and recall 
-measuring a model’s performance. 
-Pre-trained Model A machine learning model that has been trained 
-on a large dataset and can be finetuned for a 
-specific task. 
-Morphological Richness The ability of languages like Turkish to form 
-derivatives of words through the addition of 
-suffixes, creating complexity in language 
-processing. 
+| Term              | Definition|
+|-------------------|-----------------------------------------------------------------------------|
+| BIST100 | Collecting Turkish-language tweets about BIST100 companies from the Twitter/X platform  |
+| Sentiment Analysis | Developing an entity-based sentiment analysis model tailored to the morphological richness of the Turkish language and financial texts |
+| Natural Language Processing (NLP) | A subfield of artificial intelligence focused on enabling computers to understand and process human language |
+| Machine Learning (ML) | A field of artificial intelligence that enables computers to learn from data without explicit programming |
+| Entity-Based Sentiment Analysis | A method of analysing sentiments specifically associated with an entity (e.g., a company) |
+| Twitter/X | A social media platform where users share short text-based posts for communication |
+| F1 Score | A metric that balances precision and recall measuring a model’s performance |
+| Pre-trained Model | A machine learning model that has been trained on a large dataset and can be finetuned for a specific task |
+| Morphological Richness | The ability of languages like Turkish to form derivatives of words through the addition of suffixes, creating complexity in language processing |
 
 # 2. OVERALL DESCRIPTION 
 ## 2.1. Product Perspective
@@ -112,7 +98,8 @@ as marketing, finance and manufacturing. Adopting a continuous improvement and v
 
 ● In the Analysis & Planning phase, it is decided which data will be collected, from 
 where, and under which topics. Along with task distribution for the team, deficiencies and 
-requirements are identified, and a timeline is created. 
+requirements are identified, and a timeline is created.
+ 
 ● In the Design phase, decisions are made regarding which technologies and methods will 
 be used for the project. Since a Turkish NLP model will be created at this stage, care is taken to 
 select methods that are effective for Turkish, and answers are sought to the question of how 
@@ -123,13 +110,16 @@ project components.
 
 ● In the Test & Deploy phase, all components of the final version of the project are tested, 
 and it is prepared for release. 
+
 ● In the Review phase, the final version of the project is shared with stakeholders and 
 optionally with potential users, and feedback is collected. Stakeholders make new decisions 
 regarding the project's shortcomings and additional requests, marking the end of the cycle for 
 the next iteration. After this step, the project can either be published or move into a new agile 
 cycle, with all steps repeated. 
+
 ● In the Launch phase, the final version of the completed project is published. After the 
-launch, maintenance and updates are carried out regularly. 
+launch, maintenance and updates are carried out regularly.
+ 
 ## 2.2. User Characteristic
 ### 2.2.1. Participants 
 ● Participants must have a professional or academic interest in financial 
@@ -150,18 +140,24 @@ data interpretation.
 The user interface will be available for: 
 • Android devices with Android 7.0 (Nougat) or 
 higher. [1]
+
 • iOS devices with iOS 12.0 or later. [2]
 The interface will be simple and lightweight, designed primarily for querying 
 sentiment analysis results regarding BIST100 companies. 
 ### 3.1.2. Hardware Interfaces
 There are no specific hardware interface requirements. The application can run 
 on any modern smartphone that meets the minimum OS requirements. 
+
 Minimum hardware specifications: 
+
 ● Android: At least 1 GB RAM and 50 MB of free 
 storage. [1]
+
 ● iOS: At least 1 GB RAM and 50 MB of free 
 storage. [2]
+
 Network connectivity is required to access backend services. 
+
 ### 3.1.3. Software Interfaces
 The application does not depend on any external software interfaces or libraries 
 installed on the user’s device. 
@@ -169,9 +165,12 @@ installed on the user’s device.
 ### 3.1.4. Communication Interfaces
 The application requires an active internet connection to communicate with 
 backend cloud services. 
-● Communication will be over secure HTTPS protocols. 
+
+● Communication will be over secure HTTPS protocols.
+ 
 ● The app will send user queries to the backend API and receive processed 
 sentiment analysis results. 
+
 ## 3.2. Functional Requirements
 ### 3.2.1. Login/Register Use Case
 Use Case:
@@ -216,6 +215,7 @@ Admin Login Process:
 admin to re-enter their credentials until successful login. 
 
 Exiting the System: 
+
 ● Both Participants and Admins have the option to exit the system at any point by selecting 
 the "Exit" function.
  
@@ -435,29 +435,38 @@ application, it does not require good performance hardware. An Android or iOS de
 today's world devices will be good enough, more details on the below. 
 ## 3.4. Software System Attributes 
 ### 3.4.1. Portability
+
 • The mobile app is designed to run on both Android 7.0+ and iOS 12.0+. 
+
 • The results which pre-trained model produces reach through backend, cloud
 platform. It’s independent.
 
 ### 3.4.2. Performance 
 • The model API endpoints must provide an average response time of <1 
 second under load. 
+
 • The application must be designed with efficient, optimized algorithms to 
 keep fluency. 
+
 ### 3.4.3. Usability 
 • Company-specific sentiment analysis. 
+
 • Error messages (e.g., “Network Unavailable”) must provide actionable 
 guidance to the user. 
+
 ### 3.4.4. Adaptability 
 • The system is designed to integrate new features, such as expanded 
 sentiment categories or support for additional languages (e.g., English), 
 without major architectural changes. 
+
 ### 3.4.5. Scalability 
 • Backend services must dynamically scale to support 5x the current user load 
 during market events. 
+
 ### 3.4.6. Security
 • All data exchanged between the mobile app and backend must be encrypted 
 using TLS 1.2 or higher. 
+
 • Sentiment analysis results and user queries must be anonymized and stored 
 in compliance with Turkish data protection laws (KVKK). 
 
@@ -465,11 +474,14 @@ in compliance with Turkish data protection laws (KVKK).
 ### 3.5.1. Data Integrity
 • Tweets fetched for analysis must not be altered during processing to ensure sentiment 
 results are trustworthy. 
+
 ### 3.5.2. User Safety
 • Users should be warned against over-reliance on sentiment trends, emphasizing that the 
 tool complements, not replaces, professional financial analysis. 
+
 ### 3.5.3. System Reliability
 • Backup servers must replicate critical data every hour to minimize loss in case of failure. 
+
 ### 3.5.4. Ethical Considerations
 • The system must prevent misuse of sentiment analysis (e.g., for manipulating stock 
 markets) by flagging abnormal patterns in social media data. 
@@ -492,5 +504,4 @@ https://www.jamasoftware.com/requirements-management-guide/writing￾requirement
 • Agile Methodology Explanation: https://asana.com/resources/agile-methodology
 
 • Software Requirement Specification Example Template:
-https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fwww.cse.msu.edu
-%2F~cse435%2FHandouts%2FSRSExample-webapp.doc&wdOrigin=BROWSELINK
+https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fwww.cse.msu.edu%2F~cse435%2FHandouts%2FSRSExample-webapp.doc&wdOrigin=BROWSELINK
