@@ -211,7 +211,7 @@ Relationships between classes include the Main Class connecting Actors with Stoc
 
 ![image](https://github.com/user-attachments/assets/72b9f6b2-161f-485b-b76c-dde8280d616f)
 
-### 2.2.5.
+### 2.2.5. Main Page
 **Summary:** Main functionalities of the system can be seen and accessed in this page. Users can view BIST100 Analysis, compare the analysis of two companies, add these companies to favourites and see the details of stock market shares. 
 
 **Actors:** User, Admin. 
