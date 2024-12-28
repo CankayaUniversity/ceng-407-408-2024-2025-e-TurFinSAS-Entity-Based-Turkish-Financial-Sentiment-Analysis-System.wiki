@@ -25,8 +25,29 @@ system that meets the technical and functional requirements of the project. It s
 | Admin Page | An interface for the system that lets administrators change configurations, data, and method |
 | API | Set of protocols for interacting with software applications or data sources |
 | BIST100 | The top 100 companies listed on Borsa Istanbul, a major Turkish stock market index |
-| Class Diagram | A diagram illustrating the structure and relationships of classes in the system architecture 
-|
+| Class Diagram | A diagram illustrating the structure and relationships of classes in the system architecture |
+| Comparison Feature | Function that enables users to compare stock performance of different companies |
+| Dataset | Structured collection of the data used for training and testing sentiment analysis models |
+| e-TurFinSAS | Entity-Based Turkish Financial Sentiment Analysis System designed for BIST100 companies |
+| Entity-Based Sentiment Analysis | Analysing sentiment specific to entities such as companies or stocks within financial contexts |
+| F1 Score | The harmonic mean of precision and recall, used as an evaluation metric for sentiment analysis |
+| Firebase | A backend-as-a-service platform used for database and application management |
+| Investing | Financial website that provides market data, used as a data source in this project |
+| KAP | Public Disclosure Platform (Kamuyu Aydınlatma Platformu), a source for Turkish financial data |
+| Main Page | The central interface for users to access system functionalities like analysis and comparisons |
+| NLP | The field of AI focused on the interaction between computers and human language |
+| Precision | A metric to evaluate the relevance of positive sentiment predictions made by the system |
+| Preprocessing | Steps taken to clean and prepare raw data for analysis, such as tokenization or normalization |
+| Recall | A metric to assess the system's ability to identify all relevant sentiment instances |
+| SDD | Software Design Document |
+| Sentiment Analysis | Process to determine the emotional tone (positive, negative, or neutral) within text data | 
+| TensorFlow | Open-source machine learning framework used for model development in this project |
+| TradingView | Platform that provides stock market analysis and data, utilized in this project |
+| X | Social media platform used as a data source for gathering public sentiment about companies |
+
+
+
+
                                            
 
 
