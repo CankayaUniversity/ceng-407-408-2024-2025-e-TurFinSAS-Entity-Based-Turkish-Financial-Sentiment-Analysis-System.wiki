@@ -4,3 +4,25 @@ The purpose of the e-TurFinSAS project is to create an entity-based Financial Se
 
 The goal of this Software Design Description (SDD) is to provide technical guidance for the development of the project. This document outlines the architectural and design details of the system. The document acts as reference for future development, ensuring alignment with the project’s purpose and requirements, with the respect to information in the document. 
 
+## 1.2. Scope of the Project
+This Software Design Description outlines the design and architecture of the "eTurFinSAS: Entity-Based Turkish Financial Sentiment Analysis System." The document provides a detailed description of the system's objectives, functional and nonfunctional requirements, design decisions, and architectural components. It aims to serve as a comprehensive reference for stakeholders, including developers, project managers, and future maintainers, ensuring alignment on the technical aspects of the system. 
+The scope of the document includes: 
+**●System Overview:** Define the purpose of the system, which is to perform entity-based sentiment analysis on Turkish financial texts, particularly social media data, to classify sentiment as positive, negative, or neutral. 
+**●Functional Requirements:** Details the expected behavior of the system, including the collection, processing, and analysis of social media data for sentiment classification. 
+**●Design Considerations:** Discusses challenges such as the morphological complexity of Turkish, data preprocessing, and model training for the financial domain. 
+**●Design Approach:** Describe the high-level architecture of the system, including backend data collection, natural language processing (NLP) pipelines, and model integration for sentiment analysis. Focus on modularity and scalability to ensure adaptability to future requirements. 
+**●System Architecture:** Describes the software components, their interactions, and how they integrate to meet project goals. 
+**●Technical Constraints:** Identifies limitations such as dataset availability, processing power, and real-time analysis requirements. 
+**●Evaluation Metrics:** Defines the success criteria, including accuracy, precision, recall, and F1 score for sentiment analysis models. 
+**●Risk Assessment:** Addresses potential risks and mitigation strategies related to data privacy, ethical considerations, and model performance. 
+This document provides a foundation for developing a robust and efficient 
+system that meets the technical and functional requirements of the project. It serves as a reference for the development team and ensures alignment across all phases of the project lifecycle. 
+## 1.3. Glossary
+| Term              | Definition|
+|-------------------|-----------------------------------------------------------------------------|
+| Accuracy | Measure of the frequency of accurate sentiment analysis predictions  |                                          
+
+
+
+
+
