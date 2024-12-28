@@ -20,7 +20,14 @@ system that meets the technical and functional requirements of the project. It s
 ## 1.3. Glossary
 | Term              | Definition|
 |-------------------|-----------------------------------------------------------------------------|
-| Accuracy | Measure of the frequency of accurate sentiment analysis predictions  |                                          
+| Accuracy | Measure of the frequency of accurate sentiment analysis predictions  |
+| Activity Diagram | Graphical representation of workflows and processes within the system |
+| Admin Page | An interface for the system that lets administrators change configurations, data, and method |
+| API | Set of protocols for interacting with software applications or data sources |
+| BIST100 | The top 100 companies listed on Borsa Istanbul, a major Turkish stock market index |
+| Class Diagram | A diagram illustrating the structure and relationships of classes in the system architecture 
+|
+                                           
 
 
 
