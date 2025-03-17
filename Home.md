@@ -26,7 +26,7 @@ _**Dr. Gül TOKDEMİR**_
 
 ### Documents
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-e-TurFinSAS-Entity-Based-Turkish-Financial-Sentiment-Analysis-System/wiki/Literature-Review)
-* [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-e-TurFinSAS-Entity-Based-Turkish-Financial-Sentiment-Analysis-System/wiki/Project-Work-Plan)
+* [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-e-TurFinSAS-Entity-Based-Turkish-Financial-Sentiment-Analysis-System/wiki/Project-Work-Plan-(407))
 * [System Requirement Specification](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-e-TurFinSAS-Entity-Based-Turkish-Financial-Sentiment-Analysis-System/wiki/System-Requirements-Specification)
 * [Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-e-TurFinSAS-Entity-Based-Turkish-Financial-Sentiment-Analysis-System/wiki/Project-Web-Page)
 * [Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-e-TurFinSAS-Entity-Based-Turkish-Financial-Sentiment-Analysis-System/wiki/Software-Design-Description)
