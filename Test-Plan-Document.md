@@ -191,3 +191,62 @@ button must function reliably across all pages, maintain user context, and provi
 | SM.RG.BTN.01    | M            | Clicking the Register Button redirects users to the sign-up form.                        |
 | SM.RG.BTN.02    | M            | Users can enter their credentials on the sign-up form.                                   |
 | SM.RG.BTN.03    | H            | Register Button must be visible, responsive, and functional across all devices.          |
+
+| **TC ID**       | **Priority** | **Scenario Description**                                                                 |
+|-----------------|:------------:|------------------------------------------------------------------------------------------|
+| SM.LOG.BTN.01   | H            | Clicking the Login Button submits entered credentials for authentication.                |
+| SM.LOG.BTN.02   | H            | Login Button allows users to access their accounts.                                      |
+| SM.LOG.BTN.03   | H            | Login Button must be clearly visible, responsive, andfunctional across all devices.      |
+
+| **TC ID**        | **Priority** | **Scenario Description**                                                                 |
+|------------------|:------------:|------------------------------------------------------------------------------------------|
+| SM.ADMN.BTN.01   | H            | Clicking Admin Login Button with pre-declared ID and password grants access to Admin Panel. |
+
+| **TC ID**        | **Priority** | **Scenario Description**                                                                 |
+|------------------|:------------:|------------------------------------------------------------------------------------------|
+| SM.EXT.BTN.01    | M            | Clicking Exit Button closes the application or logs out the current session.             |
+| SM.EXT.BTN.02    | M            | Exit Button must be easily accessible and responsive.                                    |
+| SM.EXT.BTN.03    | M            | Exit Button must provide confirmation if needed to prevent accidental exits.             |
+
+| **TC ID**         | **Priority** | **Scenario Description**                                                                 |
+|-------------------|:------------:|------------------------------------------------------------------------------------------|
+| MM.COMP.BTN.01    | H            | Clicking Compare Companies Button retrieves financial data of two selected companies.    |
+| MM.COMP.BTN.02    | H            | Clicking Compare Companies Button displays a side-by-side comparison of stock prices.   |
+| MM.COMP.BTN.03    | H            | Clicking Compare Companies Button shows market trends and sentiment insights.           |
+| MM.COMP.BTN.04    | H            | Compare Companies Button must be visible, responsive, and functional across all devices.|
+
+| **TC ID**         | **Priority** | **Scenario Description**                                                                 |
+|-------------------|:------------:|------------------------------------------------------------------------------------------|
+| MM.STCK.BTN.01    | H            | Clicking Stocks Button displays detailed information of all BIST100-listed companies.    |
+| MM.STCK.BTN.02    | M            | Stocks Button provides current stock prices, market capitalization, and trading volume. |
+| MM.STCK.BTN.03    | H            | Stocks Button must be easily accessible, responsive, and capable of loading real-time stock data. |
+
+| **TC ID**         | **Priority** | **Scenario Description**                                                                 |
+|-------------------|:------------:|------------------------------------------------------------------------------------------|
+| MM.ANLY.BTN.01    | H            | Clicking Analysis Button displays AI-driven predictions for a selected BIST100 company.  |
+| MM.ANLY.BTN.02    | H            | Analysis Button shows sentiment analysis and key financial insights.                     |
+| MM.ANLY.BTN.03    | H            | Analysis Button must be clearly visible, responsive, and provide real-time updates.      |
+
+| **TC ID**         | **Priority** | **Scenario Description**                                                                 |
+|-------------------|:------------:|------------------------------------------------------------------------------------------|
+| MM.FAV.BTN.01     | M            | Clicking Favorites Button presents user-selected BIST100 companies.                      |
+| MM.FAV.BTN.02     | M            | Favorites Button displays latest sentiment analysis and financial data of selected companies. |
+| MM.FAV.BTN.03     | M            | Favorites Button must be responsive and support easy navigation and content filtering.   |
+
+| **TC ID**         | **Priority** | **Scenario Description**                                                                 |
+|-------------------|:------------:|------------------------------------------------------------------------------------------|
+| MM.SET.BTN.01     | L            | Clicking Settings Button navigates to the Settings page.                                 |
+| MM.SET.BTN.02     | L            | Users can configure notification settings, display options, and language preferences on the Settings page. |
+| MM.SET.BTN.03     | L            | Settings Button must be clearly accessible, responsive, and functional on all supported devices. |
+
+| **TC ID**         | **Priority** | **Scenario Description**                                                                 |
+|-------------------|:------------:|------------------------------------------------------------------------------------------|
+| MM.SRCH.BTN.01    | H            | Clicking the Search Button allows users to enter a query and dynamically displays relevant BIST100 company profiles, sentiment data, or historical performance based on the input. |
+
+# 8. DETAILED TEST CASES
+## 8.1 SM.RG.BTN.01
+## 8.2 SM.RG.BTN.02
+## 8.3 SM.RG.BTN.03
+## 8.4 SM.LOG.BTN.01
+## 8.5 SM.LOG.BTN.02
+## 8.6 SM.LOG.BTN.03
