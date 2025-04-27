@@ -257,25 +257,71 @@ button must function reliably across all pages, maintain user context, and provi
 ![image](https://github.com/user-attachments/assets/f49f5c2d-51ac-49bb-a541-6300682c43d3)
 
 ## 8.5 SM.LOG.BTN.02
+![image](https://github.com/user-attachments/assets/914ffcca-0578-4500-927d-9fc4afc9de49)
+
 ## 8.6 SM.LOG.BTN.03
+![image](https://github.com/user-attachments/assets/222acacf-c73a-4934-9e86-45c793c82edf)
+
 ## 8.7 SM.ADMN.BTN.01 
+![image](https://github.com/user-attachments/assets/38dd6a1d-8381-4daf-a9d8-bc404099ad3c)
+
 ## 8.8 SM.EXT.BTN.01 
-## 8.9 SM.EXT.BTN.02 
+![image](https://github.com/user-attachments/assets/03e046a0-ed46-4ab2-9642-cf46309966b0)
+
+## 8.9 SM.EXT.BTN.02
+![image](https://github.com/user-attachments/assets/f1884213-6be7-4ed9-9f9a-47021c28cb8c)
+ 
 ## 8.10 SM.EXT.BTN.03 
+![image](https://github.com/user-attachments/assets/f2e00a1a-7b28-4f73-bbf1-4c521bbb529e)
+
 ## 8.11 MM.COMP.BTN.01 
+![image](https://github.com/user-attachments/assets/5c87093d-5aab-45cd-8f36-337bff9c7390)
+
 ## 8.12 MM.COMP.BTN.02
+![image](https://github.com/user-attachments/assets/8a38931c-e7bb-4439-b3c9-002dfbdee089)
+
 ## 8.13 MM.COMP.BTN.03
+![image](https://github.com/user-attachments/assets/7aaf18d5-9820-4f44-a7a2-ba7bbcbc3824)
+
 ## 8.14 MM.COMP.BTN.04
+![image](https://github.com/user-attachments/assets/42402425-1a78-40eb-963c-2838d1989310)
+
 ## 8.15 MM.STCK.BTN.01 
+![image](https://github.com/user-attachments/assets/d7f4ba29-6cd7-483e-bf92-c8180897a87f)
+
 ## 8.16 MM.STCK.BTN.02
-## 8.17 MM.STCK.BTN.03 
+![image](https://github.com/user-attachments/assets/5470adc7-71c5-4aef-bda4-c10d3d96b532)
+
+## 8.17 MM.STCK.BTN.03
+![image](https://github.com/user-attachments/assets/f5f1cf40-e793-4c77-9084-c76b16d67928)
+ 
 ## 8.18 MM.ANLY.BTN.01
-## 8.19 MM.ANLY.BTN.02 
+![image](https://github.com/user-attachments/assets/8864a67a-7088-4e52-a7fa-853d599a6f50)
+
+## 8.19 MM.ANLY.BTN.02
+![image](https://github.com/user-attachments/assets/f7e61a06-36c0-4e4f-9287-e3a2fe02f5a8)
+ 
 ## 8.20 MM.ANLY.BTN.03
-## 8.21 MM.FAV.BTN.01 
-## 8.22 MM.FAV.BTN.02 
+![image](https://github.com/user-attachments/assets/faa714d7-6fcc-4d1e-94fa-def13a133721)
+
+## 8.21 MM.FAV.BTN.01
+![image](https://github.com/user-attachments/assets/21c0e525-2ece-401e-bacd-422c6288046b)
+ 
+## 8.22 MM.FAV.BTN.02
+![image](https://github.com/user-attachments/assets/a9b9a667-7e21-4a07-b91b-35d8a7de784b)
+ 
 ## 8.23 MM.FAV.BTN.03 
+![image](https://github.com/user-attachments/assets/53276271-07c5-4eab-b601-fa9c4109ab72)
+
 ## 8.24 MM.SET.BTN.01
+![image](https://github.com/user-attachments/assets/4efe7c47-45f1-4852-8395-7e909794940e)
+
 ## 8.25 MM.SET.BTN.02
+![image](https://github.com/user-attachments/assets/4b4e1250-d8ac-478d-a0ab-99d8f8ff18ec)
+
 ## 8.26 MM.SET.BTN.03
+![image](https://github.com/user-attachments/assets/d73086bd-153a-4bec-bd6a-f3c7dcad59cf)
+
 ## 8.27 MM.SRCH.BTN.01
+![image](https://github.com/user-attachments/assets/84998b39-0cf3-46df-9890-6cb65ab83b1a)
+
