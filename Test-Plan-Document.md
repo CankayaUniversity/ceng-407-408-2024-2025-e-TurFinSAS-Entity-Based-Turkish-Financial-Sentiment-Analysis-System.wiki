@@ -245,14 +245,37 @@ button must function reliably across all pages, maintain user context, and provi
 
 # 8. DETAILED TEST CASES
 ## 8.1 SM.RG.BTN.01
+![image](https://github.com/user-attachments/assets/535dbb6d-3ec6-470b-b93b-50c5f3f7767a)
+
 ## 8.2 SM.RG.BTN.02
+![image](https://github.com/user-attachments/assets/0b2a12bb-88b8-4f55-8f61-612e0d3aa56f)
+
 ## 8.3 SM.RG.BTN.03
+![image](https://github.com/user-attachments/assets/46f9f117-f32d-41ea-97b5-154e4508fba2)
+
 ## 8.4 SM.LOG.BTN.01
+![image](https://github.com/user-attachments/assets/f49f5c2d-51ac-49bb-a541-6300682c43d3)
+
 ## 8.5 SM.LOG.BTN.02
 ## 8.6 SM.LOG.BTN.03
-## 8.6 SM.LOG.BTN.03
-## 8.6 SM.LOG.BTN.03
-## 8.6 SM.LOG.BTN.03
-## 8.6 SM.LOG.BTN.03
-## 8.6 SM.LOG.BTN.03
-## 8.6 SM.LOG.BTN.03## 8.6 SM.LOG.BTN.03
+## 8.7 SM.ADMN.BTN.01 
+## 8.8 SM.EXT.BTN.01 
+## 8.9 SM.EXT.BTN.02 
+## 8.10 SM.EXT.BTN.03 
+## 8.11 MM.COMP.BTN.01 
+## 8.12 MM.COMP.BTN.02
+## 8.13 MM.COMP.BTN.03
+## 8.14 MM.COMP.BTN.04
+## 8.15 MM.STCK.BTN.01 
+## 8.16 MM.STCK.BTN.02
+## 8.17 MM.STCK.BTN.03 
+## 8.18 MM.ANLY.BTN.01
+## 8.19 MM.ANLY.BTN.02 
+## 8.20 MM.ANLY.BTN.03
+## 8.21 MM.FAV.BTN.01 
+## 8.22 MM.FAV.BTN.02 
+## 8.23 MM.FAV.BTN.03 
+## 8.24 MM.SET.BTN.01
+## 8.25 MM.SET.BTN.02
+## 8.26 MM.SET.BTN.03
+## 8.27 MM.SRCH.BTN.01
