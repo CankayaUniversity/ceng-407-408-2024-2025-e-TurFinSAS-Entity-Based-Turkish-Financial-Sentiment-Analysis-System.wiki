@@ -327,3 +327,21 @@ button must function reliably across all pages, maintain user context, and provi
 ## 8.27 MM.SRCH.BTN.01
 ![image](https://github.com/user-attachments/assets/84998b39-0cf3-46df-9890-6cb65ab83b1a)
 
+# 9. TEST RESULTS
+## 9.1. Individual Test Results
+![image](https://github.com/user-attachments/assets/3753db9b-21bd-406d-a8b8-6843dd587185)
+![image](https://github.com/user-attachments/assets/0c67dafe-3822-4f21-9c98-92af6ccf3e3d)
+![image](https://github.com/user-attachments/assets/0bd58fb5-bf52-42f2-ab1f-bbd4c6e79bba)
+![image](https://github.com/user-attachments/assets/6ee6aa11-d1c0-4fd2-b768-eb73dbb3ada9)
+
+## 9.2. Summary of Test Results
+![image](https://github.com/user-attachments/assets/85074ec0-8d39-4adf-82f1-5c10e7e921ac)
+
+## 9.3. Exit Criteria
+![image](https://github.com/user-attachments/assets/0dff37a4-9a0b-42bd-a258-e8fcc1d596db)
+
+## 9.4. Known Problems
+MM.ANLY.BTN.01 (Ensure clicking Analysis Button displays AI-driven predictions for a selected BIST100 company.) need to be passed.
+
+## 9.5. Conclusion
+As a result, all tests except one (MM.ANLY.BTN.01) were successful. The aim is to make the failed test successful with the upcoming updates and improvements.
