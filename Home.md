@@ -35,3 +35,5 @@ _**Dr. Gül TOKDEMİR**_
 * [Project Report (408)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-e-TurFinSAS-Entity-Based-Turkish-Financial-Sentiment-Analysis-System/wiki/Project-Report-(408))
 * [Test Plan and Results Document](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-e-TurFinSAS-Entity-Based-Turkish-Financial-Sentiment-Analysis-System/wiki/Test-Plan-and-Results-Document)
 * [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-e-TurFinSAS-Entity-Based-Turkish-Financial-Sentiment-Analysis-System/wiki/Project-Poster)
+* [Demo Video](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-e-TurFinSAS-Entity-Based-Turkish-Financial-Sentiment-Analysis-System/wiki/Demo-Video)
+
